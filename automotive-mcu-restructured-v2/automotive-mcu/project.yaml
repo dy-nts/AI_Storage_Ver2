@@ -1,0 +1,23 @@
+version: 2
+topic: "자동차 SW 개발"
+name: "자동차 SW 개발 Knowledge Base"
+slug: "automotive-sw-development"
+kb_type: "Technology / Software / Research"
+language: "ko"
+countries:
+  - "KR"
+site: "none"
+gcp_level: 0
+public: true
+created: 2026-10-26
+categories:
+  - {id: mcu-driver-develop, folder: "content/01-MCU-Driver-Develop", label: "MCU Driver Develop"}
+  - {id: a-spice, folder: "content/02-A-SPICE", label: "A-SPICE"}
+  - {id: sw-issues, folder: "content/03-Automotive-SW-Issues", label: "자동차 SW 개발 이슈"}
+  - {id: etc, folder: "content/04-ETC", label: "ETC"}
+separate_folders:
+  - {id: overview, folder: "overview"}
+public_repository: "AI_Storage (automotive-mcu/ 하위)"
+development_repository: "automotive-mcu-development-knowledge-base-dev"
+development_visibility: private
+source_policy: link-only
